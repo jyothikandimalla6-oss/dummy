@@ -1,0 +1,65 @@
+*{
+
+    background-color: blanchedalmond;
+
+    font-family: 'Times New Roman', Times, serif;
+
+}
+
+#box{
+
+    background-color: blue;
+
+}
+
+.heading{
+
+    color: red;
+
+}
+
+.header{
+
+    color:rgb(209, 21, 197);
+
+}
+
+h4{
+
+    color: aqua;
+
+}
+
+h5{
+
+    text-align: center;
+
+    text-transform: capitalize;
+
+}
+
+#outer p{
+
+    font-size: 25px;
+
+}
+
+#inner p{
+
+    font-size: 10px;
+
+}
+
+#border{
+
+    height: 100px;
+
+    width: 100px;
+
+    background-color:rgba(0,255,0,1);
+
+    border-radius: 50%;
+
+}
+
+
